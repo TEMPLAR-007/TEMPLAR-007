@@ -4,7 +4,7 @@
 
 - 💻 Full Stack Web Developer
 - ⚡ I love exploring other technologies and frameworks that catch my interest!.
-- 📫 Email arefin.khan8364@gmail.com
+- 📫 Email arefin.khan.869@gmail.com
 
 ## Connect with Me
 
