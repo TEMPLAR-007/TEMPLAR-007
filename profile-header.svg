@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title description" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" role="img" aria-labelledby="title description" shape-rendering="crispEdges">
   <title id="title">Arefin Khan - Full-Stack Developer</title>
   <desc id="description">Colorful pixel art developer studio at night</desc>
   <rect width="1200" height="360" fill="#11132f"/>
-  <rect y="298" width="1200" height="62" fill="#1b1740"/>
+  <rect y="298" width="1200" height="12" fill="#1b1740"/>
   <rect y="298" width="1200" height="8" fill="#6c4cff"/>
   <g opacity="0.9">
     <rect x="32" y="28" width="6" height="6" fill="#27e1ff"/><rect x="172" y="50" width="5" height="5" fill="#ffe66d"/>
@@ -14,9 +14,6 @@
   <text x="54" y="149" fill="#fff8e7" font-family="Courier New, monospace" font-size="58" font-weight="700" letter-spacing="-3">AREFIN KHAN</text>
   <rect x="54" y="172" width="170" height="8" fill="#27e1ff"/><rect x="224" y="172" width="150" height="8" fill="#ff4fa3"/><rect x="374" y="172" width="92" height="8" fill="#ffe66d"/>
   <text x="54" y="225" fill="#ffe66d" font-family="Courier New, monospace" font-size="21" letter-spacing="2">FULL-STACK DEVELOPER</text>
-  <text x="54" y="264" fill="#b9b6e5" font-family="Courier New, monospace" font-size="14" letter-spacing="2">REACT / NEXT.JS / NODE.JS / DJANGO</text>
-  <rect x="54" y="315" width="10" height="10" fill="#50fa7b"/>
-  <text x="78" y="325" fill="#50fa7b" font-family="Courier New, monospace" font-size="13" letter-spacing="2">AVAILABLE FOR REMOTE WORK</text>
   <g transform="translate(650 22)">
     <rect width="510" height="276" fill="#211c50"/><rect x="10" y="10" width="490" height="256" fill="#18163d"/>
     <rect x="304" y="22" width="170" height="106" fill="#101b42"/><rect x="312" y="30" width="154" height="90" fill="#18285a"/>
