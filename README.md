@@ -3,8 +3,6 @@
   <img src="./profile-header.svg" alt="Arefin Khan — Full-Stack Developer" width="100%" />
 </picture>
 
-I build production web applications across the full stack — translating product requirements into responsive interfaces, reliable APIs, clear data models, authentication, and third-party integrations.
-
 <p align="center">
   <a href="https://react.dev" title="React"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" height="38" /></a>&nbsp;&nbsp;
   <a href="https://nextjs.org/docs" title="Next.js"><img src="https://cdn.simpleicons.org/nextdotjs/000/fff" alt="Next.js" height="38" /></a>&nbsp;&nbsp;
@@ -16,6 +14,12 @@ I build production web applications across the full stack — translating produc
 </p>
 
 ---
+
+## About
+
+I build production web applications across the full stack — translating product requirements into responsive interfaces, reliable APIs, clear data models, authentication, and third-party integrations.
+
+Based in Dhaka, Bangladesh · 3+ years of production experience
 
 ## Current signal
 
