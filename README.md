@@ -17,9 +17,7 @@
 
 ## About
 
-I build production web applications across the full stack — translating product requirements into responsive interfaces, reliable APIs, clear data models, authentication, and third-party integrations.
-
-Based in Dhaka, Bangladesh · 3+ years of production experience
+I don't pretend to know every answer. If I don't know something, I'll say so — then I'll research, test, and keep digging until I understand it well enough to build the right solution. That's the part of software I enjoy most.
 
 ## Current signal
 
