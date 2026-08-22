@@ -5,6 +5,18 @@
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
       <path d="M48 0H0V48" fill="none" stroke="#f2f0e9" stroke-opacity="0.07"/>
     </pattern>
+    <style>
+      .ring-a { animation: ring-pulse 3.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .ring-b { animation: ring-pulse 3.8s ease-in-out -1.9s infinite; transform-box: fill-box; transform-origin: center; }
+      .bar-a { animation: bar-pulse 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .bar-b { animation: bar-pulse 1.8s ease-in-out -0.6s infinite; transform-box: fill-box; transform-origin: center; }
+      .bar-c { animation: bar-pulse 1.8s ease-in-out -1.2s infinite; transform-box: fill-box; transform-origin: center; }
+      .status-dot { animation: status-pulse 2s ease-in-out infinite; }
+      @keyframes ring-pulse { 50% { opacity: 0.45; transform: scale(1.06); } }
+      @keyframes bar-pulse { 50% { transform: scaleY(0.55); } }
+      @keyframes status-pulse { 50% { opacity: 0.35; } }
+      @media (prefers-reduced-motion: reduce) { .ring-a, .ring-b, .bar-a, .bar-b, .bar-c, .status-dot { animation: none; } }
+    </style>
   </defs>
 
   <rect width="1200" height="320" rx="18" fill="#101c19"/>
@@ -15,14 +27,16 @@
   <text x="64" y="148" fill="#f2f0e9" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="-2">I build product experiences</text>
   <text x="64" y="210" fill="#f2f0e9" font-family="Georgia, serif" font-size="50" font-style="italic">from interface to infrastructure.</text>
   <text x="64" y="276" fill="#aeb7b3" font-family="Courier New, monospace" font-size="14" letter-spacing="2">REACT · NEXT.JS · TYPESCRIPT · NODE.JS · DJANGO · POSTGRESQL</text>
+  <circle class="status-dot" cx="69" cy="304" r="5" fill="#ff6c3b"/>
+  <text x="84" y="309" fill="#ff9a74" font-family="Courier New, monospace" font-size="12" letter-spacing="2">AVAILABLE FOR REMOTE FRONTEND / FULL-STACK WORK</text>
 
   <g transform="translate(1010 160)">
-    <circle r="104" fill="none" stroke="#f2f0e9" stroke-opacity="0.18"/>
-    <circle r="68" fill="none" stroke="#f2f0e9" stroke-opacity="0.28"/>
+    <circle class="ring-a" r="104" fill="none" stroke="#f2f0e9" stroke-opacity="0.18"/>
+    <circle class="ring-b" r="68" fill="none" stroke="#f2f0e9" stroke-opacity="0.28"/>
     <circle r="30" fill="#d8ff4f" fill-opacity="0.12" stroke="#d8ff4f"/>
-    <rect x="-10" y="-9" width="5" height="18" rx="2.5" fill="#d8ff4f"/>
-    <rect x="-2.5" y="-18" width="5" height="36" rx="2.5" fill="#d8ff4f"/>
-    <rect x="5" y="-13" width="5" height="26" rx="2.5" fill="#d8ff4f"/>
+    <rect class="bar-a" x="-10" y="-9" width="5" height="18" rx="2.5" fill="#d8ff4f"/>
+    <rect class="bar-b" x="-2.5" y="-18" width="5" height="36" rx="2.5" fill="#d8ff4f"/>
+    <rect class="bar-c" x="5" y="-13" width="5" height="26" rx="2.5" fill="#d8ff4f"/>
     <circle cx="-72" cy="-72" r="7" fill="#ff6c3b"/>
     <circle cx="92" cy="48" r="7" fill="#d8ff4f"/>
   </g>
