@@ -5,7 +5,15 @@
 
 I build production web applications across the full stack — translating product requirements into responsive interfaces, reliable APIs, clear data models, authentication, and third-party integrations.
 
-`React` `Next.js` `TypeScript` `Node.js` `Django` `PostgreSQL` `Supabase`
+<p align="center">
+  <img src="./tech-react.svg" alt="React" height="40" />
+  <img src="./tech-next.svg" alt="Next.js" height="40" />
+  <img src="./tech-typescript.svg" alt="TypeScript" height="40" />
+  <img src="./tech-node.svg" alt="Node.js" height="40" />
+  <img src="./tech-django.svg" alt="Django" height="40" />
+  <img src="./tech-postgres.svg" alt="PostgreSQL" height="40" />
+  <img src="./tech-supabase.svg" alt="Supabase" height="40" />
+</p>
 
 ---
 

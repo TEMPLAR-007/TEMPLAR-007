@@ -1,9 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 52" role="img" aria-label="Email" shape-rendering="crispEdges">
-  <rect width="210" height="52" fill="#101c19"/>
-  <rect x="2" y="2" width="206" height="48" fill="none" stroke="#ff6c3b" stroke-width="2"/>
-  <g fill="none" stroke="#ff6c3b" stroke-width="4">
-    <rect x="14" y="15" width="30" height="22"/>
-    <path d="M16 18l13 10 13-10"/>
-  </g>
-  <text x="58" y="33" fill="#f2f0e9" font-family="Courier New, monospace" font-size="15" font-weight="700" letter-spacing="2">EMAIL</text>
+  <rect width="210" height="52" fill="#ff6c3b"/><rect x="3" y="3" width="204" height="46" fill="none" stroke="#ffe66d" stroke-width="3"/>
+  <g fill="none" stroke="#fff8e7" stroke-width="4"><rect x="14" y="15" width="30" height="22"/><path d="M16 18l13 10 13-10"/></g>
+  <text x="58" y="33" fill="#11132f" font-family="Courier New, monospace" font-size="15" font-weight="700" letter-spacing="2">EMAIL</text>
 </svg>
