@@ -1,5 +1,5 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./profile-header-mobile.svg" />
+  <source media="(max-width: 600px)" srcset="./profile-header-mobile-color.svg" />
   <img src="./profile-header.svg" alt="Arefin Khan — Full-Stack Developer" width="100%" />
 </picture>
 
