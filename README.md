@@ -6,13 +6,13 @@
 I build production web applications across the full stack — translating product requirements into responsive interfaces, reliable APIs, clear data models, authentication, and third-party integrations.
 
 <p align="center">
-  <img src="./tech-react.svg" alt="React" height="40" />
-  <img src="./tech-next.svg" alt="Next.js" height="40" />
-  <img src="./tech-typescript.svg" alt="TypeScript" height="40" />
-  <img src="./tech-node.svg" alt="Node.js" height="40" />
-  <img src="./tech-django.svg" alt="Django" height="40" />
-  <img src="./tech-postgres.svg" alt="PostgreSQL" height="40" />
-  <img src="./tech-supabase.svg" alt="Supabase" height="40" />
+  <a href="https://react.dev" title="React"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" height="38" /></a>&nbsp;&nbsp;
+  <a href="https://nextjs.org/docs" title="Next.js"><img src="https://cdn.simpleicons.org/nextdotjs/000/fff" alt="Next.js" height="38" /></a>&nbsp;&nbsp;
+  <a href="https://www.typescriptlang.org/docs/" title="TypeScript"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" height="38" /></a>&nbsp;&nbsp;
+  <a href="https://nodejs.org/docs/latest/api/" title="Node.js"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="Node.js" height="38" /></a>&nbsp;&nbsp;
+  <a href="https://docs.djangoproject.com/" title="Django"><img src="https://cdn.simpleicons.org/django/092E20/44B78B" alt="Django" height="38" /></a>&nbsp;&nbsp;
+  <a href="https://www.postgresql.org/docs/" title="PostgreSQL"><img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" height="38" /></a>&nbsp;&nbsp;
+  <a href="https://supabase.com/docs" title="Supabase"><img src="https://cdn.simpleicons.org/supabase/3FCF8E" alt="Supabase" height="38" /></a>
 </p>
 
 ---
