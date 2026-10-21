@@ -17,7 +17,7 @@
 
 ## About
 
-I don't pretend to know every answer. If I don't know something, I'll say so — then I'll research, test, and keep digging until I understand it well enough to build the right solution. That's the part of software I enjoy most.
+I don't pretend to know every answer. If I don't know something, I'll say so -> then I'll research, test, and keep digging until I understand it well enough to build the right solution. That's the part of software I enjoy most.
 
 ## Current signal
 
