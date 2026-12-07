@@ -17,7 +17,7 @@
   <img src="assets/h-about.svg" alt="Player profile" height="28" />
 </p>
 
-**Hi, I'm Arefin.** I'm a full-stack developer from Dhaka. I build fast, polished web apps and animation-rich interfaces for startups and brands, from Next.js frontends to complete SaaS products.
+**Hi, I'm Arefin.** I'm a full-stack developer from Earth. I build fast, polished web apps and animation-rich interfaces for startups and brands, from Next.js frontends to complete SaaS products.
 
 - **I build:** Next.js apps, SaaS interfaces, GSAP-powered landing pages, API-driven dashboards
 - **I care about:** clean architecture, accessibility, reliable states
