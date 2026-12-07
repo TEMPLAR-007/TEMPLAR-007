@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arefin Khan - Full-Stack Developer</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: #1a1c2c;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+        }
+
+        a {
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #ff6b6b;
+        }
+
+        /* Banner */
+        .banner {
+            width: 100%;
+            margin: 0 0 24px;
+        }
+
+        /* Buttons */
+        .buttons {
+            text-align: center;
+            margin: 0 0 24px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 0 12px;
+            padding: 12px 24px;
+            background: #238636;
+            color: white;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+
+        .btn:hover {
+            background: #2ea043;
+        }
+
+        .btn-linkedin {
+            background: #0077b5;
+        }
+
+        .btn-linkedin:hover {
+            background: #008cb5;
+        }
+
+        .btn-email {
+            background: #e84545;
+        }
+
+        .btn-email:hover {
+            background: #f15e5e;
+        }
+
+        /* About */
+        .about {
+            text-align: center;
+            margin: 0 0 24px;
+        }
+
+        .about h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .about p {
+            font-size: 16px;
+            color: #a0a0a0;
+            margin-bottom: 24px;
+        }
+
+        .about ul {
+            list-style: none;
+            margin: 0 auto;
+            max-width: 400px;
+            padding: 0;
+        }
+
+        .about li {
+            margin: 8px 0;
+            font-size: 15px;
+        }
+
+        /* Tech icons */
+        .icons {
+            text-align: center;
+            margin: 0 0 32px;
+        }
+
+        .icons a {
+            margin: 0 8px;
+            filter: grayscale(100%);
+            transition: filter 0.2s;
+        }
+
+        .icons a:hover {
+            filter: grayscale(0%);
+        }
+
+        /* Stats */
+        .stats {
+            text-align: center;
+            margin: 0 0 24px;
+        }
+
+        .stats img {
+            width: 80%;
+            margin: 0 auto 16px;
+            display: block;
+        }
+
+        /* Services */
+        .services {
+            text-align: center;
+            margin: 0 0 32px;
+        }
+
+        .services a {
+            display: inline-block;
+            width: 80%;
+            margin: 0 auto;
+            padding: 16px;
+            background: #238636;
+            color: white;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+
+        .services a:hover {
+            background: #2ea043;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 32px 0;
+            border-top: 1px solid #303652;
+            margin: 32px 0 0;
+        }
+
+        .footer a {
+            margin: 0 16px;
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .services a {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Banner -->
+    <img src="assets/banner.svg" alt="Arefin Khan, full-stack developer. Open for freelance quests." class="banner" />
+
+    <!-- Buttons -->
+    <div class="buttons">
+        <a href="https://arefinkhan.dev" class="btn">Portfolio</a>
+        <a href="https://www.upwork.com/freelancers/~0193701ef451c5cbf2" class="btn btn-upwork">Hire me on Upwork</a>
+        <a href="https://www.linkedin.com/in/arefinkhan007/" class="btn btn-linkedin">LinkedIn</a>
+        <a href="mailto:hello@arefinkhan.dev" class="btn btn-email">Email</a>
+    </div>
+
+    <!-- About -->
+    <div class="about">
+        <h1>Hi, I'm Arefin.</h1>
+        <p>I'm a full-stack developer from Earth. I build fast, polished web apps and animation-rich interfaces for startups and brands, from Next.js frontends to complete SaaS products.</p>
+        <ul>
+            <li><strong>I build:</strong> Next.js apps, SaaS interfaces, GSAP-powered landing pages, API-driven dashboards</li>
+            <li><strong>I care about:</strong> clean architecture, accessibility, reliable states</li>
+            <li><strong>Open to:</strong> freelance projects and new opportunities</li>
+        </ul>
+    </div>
+
+    <!-- Tech icons -->
+    <div class="icons">
+        <a href="https://react.dev" title="React"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" height="32" /></a>
+        <a href="https://nextjs.org/docs" title="Next.js"><img src="https://cdn.simpleicons.org/nextdotjs/000/fff" alt="Next.js" height="32" /></a>
+        <a href="https://www.typescriptlang.org/docs/" title="TypeScript"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" height="32" /></a>
+        <a href="https://nodejs.org/docs/latest/api/" title="Node.js"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="Node.js" height="32" /></a>
+        <a href="https://docs.djangoproject.com/" title="Django"><img src="https://cdn.simpleicons.org/django/092E20/44B78B" alt="Django" height="32" /></a>
+        <a href="https://www.postgresql.org/docs/" title="PostgreSQL"><img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" height="32" /></a>
+        <a href="https://supabase.com/docs" title="Supabase"><img src="https://cdn.simpleicons.org/supabase/3FCF8E" alt="Supabase" height="32" /></a>
+        <a href="https://tailwindcss.com/docs" title="Tailwind CSS"><img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="Tailwind CSS" height="32" /></a>
+        <a href="https://gsap.com/docs" title="GSAP"><img src="https://cdn.simpleicons.org/greensock/88CE02" alt="GSAP" height="32" /></a>
+        <a href="https://framer.com/motion" title="Framer Motion"><img src="https://cdn.simpleicons.org/framer/0055FF" alt="Framer Motion" height="32" /></a>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+        <img src="assets/stats.svg" alt="Character sheet: Arefin Khan, level 4 full-stack developer, open for hire." />
+    </div>
+
+    <!-- Services -->
+    <div class="services">
+        <a href="https://www.upwork.com/freelancers/~0193701ef451c5cbf2">Services: Next.js web apps and SaaS UI, animated landing pages, full-stack builds, dashboards and API integrations.</a>
+    </div>
+
+    <!-- Inventory -->
+    <div class="about">
+        <img src="assets/h-inventory.svg" alt="Inventory" height="28" />
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <a href="https://arefinkhan.dev">arefinkhan.dev</a> ·
+        <a href="https://www.upwork.com/freelancers/~0193701ef451c5cbf2">Upwork</a> ·
+        <a href="https://www.linkedin.com/in/arefinkhan007/">LinkedIn</a> ·
+        <a href="mailto:hello@arefinkhan.dev">hello@arefinkhan.dev</a>
+    </div>
+
+</body>
+</html>
