@@ -21,7 +21,7 @@
 
 - **I build:** Next.js apps, SaaS interfaces, GSAP-powered landing pages, API-driven dashboards
 - **I care about:** clean architecture, accessibility, reliable states
-- **Right now:** taking freelance projects through [Aethorn](https://aethorn.com), my solo studio
+- **Open to:** freelance projects and new opportunities
 
 If I don't know something, I research it, test it and keep digging until I ship the right solution.
 
