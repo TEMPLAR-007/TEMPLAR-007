@@ -40,6 +40,8 @@ STATUS     open for freelance projects and remote full-stack roles
   <a href="https://t.me/Templar0007"><img src="assets/btn-telegram.svg" alt="Telegram" height="40" /></a>
   &nbsp;
   <a href="https://discord.com/users/699366989101269053"><img src="assets/btn-discord.svg" alt="Discord" height="40" /></a>
+  &nbsp;
+  <a href="mailto:hello@arefinkhan.dev"><img src="assets/btn-email.svg" alt="Email" height="40" /></a>
 </p>
 
 <img src="assets/statusbar.svg" alt="Ready. Secure. hello@arefinkhan.dev" width="100%" />
