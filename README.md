@@ -1,7 +1,4 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/header-mobile.svg" />
-  <img src="assets/header.svg" alt="Arefin Khan, full-stack developer. Terminal window." width="100%" />
-</picture>
+<img src="assets/header.svg" alt="Arefin Khan, full-stack developer. Terminal window." />
 
 <img src="assets/bar-stack.svg" alt="stack.exe" />
 
@@ -44,4 +41,4 @@ STATUS     open for freelance projects and remote full-stack roles
   <a href="mailto:hello@arefinkhan.dev"><img src="assets/btn-email.svg" alt="Email" height="40" /></a>
 </p>
 
-<img src="assets/statusbar.svg" alt="Ready. Secure. hello@arefinkhan.dev" width="100%" />
+<img src="assets/statusbar.svg" alt="Ready. Secure." />
