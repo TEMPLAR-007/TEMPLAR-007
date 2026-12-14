@@ -46,6 +46,8 @@ STATUS     open for freelance projects and remote full-stack roles
 
 <p align="center">
   <a href="https://www.upwork.com/freelancers/~0193701ef451c5cbf2"><img src="assets/btn-upwork.svg" alt="Upwork" height="30" /></a>
+  &nbsp;&nbsp;
+  <a href="https://discord.com/users/699366989101269053"><img src="assets/btn-discord.svg" alt="Discord" height="30" /></a>
 </p>
 
 <img src="assets/statusbar.svg" alt="Ready. Secure. hello@arefinkhan.dev" width="100%" />
