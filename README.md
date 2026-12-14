@@ -3,10 +3,6 @@
   <img src="assets/header.svg" alt="Arefin Khan, full-stack developer. Terminal window." width="100%" />
 </picture>
 
-<p align="center">
-  <img src="assets/type-line.svg" alt="Full-stack developer" />
-</p>
-
 <img src="assets/bar-stack.svg" alt="stack.exe" width="100%" />
 
 <p align="center">
