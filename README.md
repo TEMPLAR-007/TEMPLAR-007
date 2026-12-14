@@ -35,13 +35,9 @@ STATUS     open for freelance projects and remote full-stack roles
 <img src="assets/bar-contact.svg" alt="contact.exe" width="100%" />
 
 <p align="center">
-  <a href="https://arefinkhan.dev"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="40" /></a>
-  &nbsp;
   <a href="https://www.linkedin.com/in/arefinkhan007/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40" /></a>
   &nbsp;
   <a href="https://t.me/Templar0007"><img src="assets/btn-telegram.svg" alt="Telegram" height="40" /></a>
-  &nbsp;
-  <a href="mailto:hello@arefinkhan.dev"><img src="assets/btn-email.svg" alt="Email" height="40" /></a>
 </p>
 
 <p align="center">
