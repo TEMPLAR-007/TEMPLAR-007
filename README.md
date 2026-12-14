@@ -38,12 +38,10 @@ STATUS     open for freelance projects and remote full-stack roles
   <a href="https://www.linkedin.com/in/arefinkhan007/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40" /></a>
   &nbsp;
   <a href="https://t.me/Templar0007"><img src="assets/btn-telegram.svg" alt="Telegram" height="40" /></a>
-</p>
-
-<p align="center">
-  <a href="https://www.upwork.com/freelancers/~0193701ef451c5cbf2"><img src="assets/btn-upwork.svg" alt="Upwork" height="30" /></a>
-  &nbsp;&nbsp;
-  <a href="https://discord.com/users/699366989101269053"><img src="assets/btn-discord.svg" alt="Discord" height="30" /></a>
+  &nbsp;
+  <a href="https://www.upwork.com/freelancers/~0193701ef451c5cbf2"><img src="assets/btn-upwork.svg" alt="Upwork" height="40" /></a>
+  &nbsp;
+  <a href="https://discord.com/users/699366989101269053"><img src="assets/btn-discord.svg" alt="Discord" height="40" /></a>
 </p>
 
 <img src="assets/statusbar.svg" alt="Ready. Secure. hello@arefinkhan.dev" width="100%" />
