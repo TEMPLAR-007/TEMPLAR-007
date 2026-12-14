@@ -45,7 +45,7 @@ STATUS     open for freelance projects and remote full-stack roles
 </p>
 
 <p align="center">
-  Also available on <a href="https://www.upwork.com/freelancers/~0193701ef451c5cbf2">Upwork</a>
+  <a href="https://www.upwork.com/freelancers/~0193701ef451c5cbf2"><img src="assets/btn-upwork.svg" alt="Upwork" height="30" /></a>
 </p>
 
 <img src="assets/statusbar.svg" alt="Ready. Secure. hello@arefinkhan.dev" width="100%" />
