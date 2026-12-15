@@ -20,7 +20,7 @@
 
 <img src="assets/bar-about.svg" alt="about.txt" width="100%" />
 
-I build fast, polished web apps, from Next.js frontends to full SaaS products, with a special focus on production backends and integrations (Django, Node.js, PostgreSQL).
+I build fast, polished web apps, from frontends to full SaaS products, with a special focus on the backend work and integrations that make a product hold up in production.
 
 When I hit something I don't know, I research it, test it, and dig until I can build the right solution. That's the part of software I enjoy most.
 
