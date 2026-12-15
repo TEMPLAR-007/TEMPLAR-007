@@ -20,11 +20,9 @@
 
 <img src="assets/bar-about.svg" alt="about.txt" width="100%" />
 
-I fix, finish, and launch web apps — from Next.js frontends to full SaaS products, specializing in production backends and the integrations behind them: auth, payments, APIs, webhooks, and admin dashboards (Django, Node.js, PostgreSQL). Most of my work has been internal production systems for company clients in the US, UK, and Middle East — including an income-calculation workflow I rebuilt that cut manual processing by about 80%.
+I'm a full-stack developer. Most of my work has been inside companies, building and fixing production web apps for clients in the US, UK, and Middle East.
 
-When I hit something I don't know, I research it, test it, and dig until I can build the right solution. That's the part of software I enjoy most.
-
-I'm open to freelance projects and full-time roles. Best way to reach me is email or LinkedIn.
+Open to freelance projects and full-time roles. Email or LinkedIn is the best way to reach me.
 
 <img src="assets/bar-signal.svg" alt="signal.log" width="100%" />
 
