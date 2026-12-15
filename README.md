@@ -20,7 +20,7 @@
 
 <img src="assets/bar-about.svg" alt="about.txt" width="100%" />
 
-I build fast, polished web apps and animation-rich interfaces, from Next.js frontends to full SaaS products, with a special focus on motion and UI detail (GSAP, Three.js, Framer Motion).
+I build fast, polished web apps, from Next.js frontends to full SaaS products, with a special focus on production backends and integrations (Django, Node.js, PostgreSQL).
 
 When I hit something I don't know, I research it, test it, and dig until I can build the right solution. That's the part of software I enjoy most.
 
