@@ -20,7 +20,7 @@
 
 <img src="assets/bar-about.svg" alt="about.txt" width="100%" />
 
-I build fast, polished web apps and animation-rich interfaces for startups and brands, from Next.js frontends to complete SaaS products. I freelance under [Aethorn](https://aethorn.com).
+I build fast, polished web apps and animation-rich interfaces for startups and brands, from Next.js frontends to complete SaaS products. I'm available for freelance projects and full-time roles.
 
 I don't pretend to know every answer. If I don't know something, I'll say so, then I'll research, test, and keep digging until I understand it well enough to build the right solution. That's the part of software I enjoy most.
 
@@ -35,11 +35,11 @@ STATUS     open for freelance projects and remote full-stack roles
 <img src="assets/bar-contact.svg" alt="contact.exe" width="100%" />
 
 <p align="center">
-  <a href="https://www.upwork.com/freelancers/~0193701ef451c5cbf2"><img src="assets/btn-upwork.svg" alt="Hire me on Upwork" height="40" /></a>
-  &nbsp;
-  <a href="https://arefinkhan.dev"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="40" /></a>
-  &nbsp;
   <a href="https://www.linkedin.com/in/arefinkhan007/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40" /></a>
+  &nbsp;
+  <a href="https://t.me/Templar0007"><img src="assets/btn-telegram.svg" alt="Telegram" height="40" /></a>
+  &nbsp;
+  <a href="https://discord.com/users/699366989101269053"><img src="assets/btn-discord.svg" alt="Discord" height="40" /></a>
   &nbsp;
   <a href="mailto:hello@arefinkhan.dev"><img src="assets/btn-email.svg" alt="Email" height="40" /></a>
 </p>
