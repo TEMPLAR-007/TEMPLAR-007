@@ -20,9 +20,11 @@
 
 <img src="assets/bar-about.svg" alt="about.txt" width="100%" />
 
-I'm a full-stack developer. Most of my work has been inside companies, building and fixing production web apps for clients in the US, UK, and Middle East.
+I build fast, polished web apps and animation-rich interfaces, from Next.js frontends to full SaaS products, with a special focus on motion and UI detail (GSAP, Three.js, Framer Motion).
 
-Open to freelance projects and full-time roles. Email or LinkedIn is the best way to reach me.
+When I hit something I don't know, I research it, test it, and dig until I can build the right solution. That's the part of software I enjoy most.
+
+I'm open to freelance projects and full-time roles. Best way to reach me is email or LinkedIn.
 
 <img src="assets/bar-signal.svg" alt="signal.log" width="100%" />
 
