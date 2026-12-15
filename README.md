@@ -20,7 +20,7 @@
 
 <img src="assets/bar-about.svg" alt="about.txt" width="100%" />
 
-I fix, finish, and launch web apps — from Next.js frontends to full SaaS products, specializing in production backends and the integrations behind them: auth, payments, APIs, webhooks, and admin dashboards (Django, Node.js, PostgreSQL). Recently built [TaskNotch](https://www.tasknotch.app/), and rebuilt an income-calculation workflow that cut manual processing by about 80%.
+I fix, finish, and launch web apps — from Next.js frontends to full SaaS products, specializing in production backends and the integrations behind them: auth, payments, APIs, webhooks, and admin dashboards (Django, Node.js, PostgreSQL). Most of my work has been internal production systems for company clients in the US, UK, and Middle East — including an income-calculation workflow I rebuilt that cut manual processing by about 80%.
 
 When I hit something I don't know, I research it, test it, and dig until I can build the right solution. That's the part of software I enjoy most.
 
