@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/header-mobile.svg" />
-  <img src="assets/header.svg" alt="Arefin Khan, full-stack developer. Terminal window." width="100%" />
+  <source media="(max-width: 600px)" srcset="assets/header-mobile.svg?v=3" />
+  <img src="assets/header.svg?v=3" alt="Arefin Khan, full-stack developer. Terminal window." width="100%" />
 </picture>
 
 <img src="assets/bar-stack.svg" alt="stack.exe" width="100%" />
